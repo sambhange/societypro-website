@@ -1,1 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<meta name="description" content="SocietyPro — Smart society management software for cooperative housing societies across India. Maintenance billing, complaints, accounting and more. Starting at ₹25/flat/month."/>
+<meta name="keywords" content="society management software, housing society app, CHS software, apartment management, gated community, maintenance billing India"/>
+<meta name="author" content="SocietyPro"/>
+<meta property="og:title" content="SocietyPro — Smart Society Management"/>
+<meta property="og:description" content="Digitize your society in days. Maintenance, complaints, accounting, resident portal. ₹25/flat/month."/>
+<meta property="og:url" content="https://societyproapp.com"/>
+<title>SocietyPro — Smart Society Management for Every Society in India</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--dark:#0F172A;--navy:#1E3A8A;--blue:#2563EB;--purple:#7C3AED;--green:#16A34A;--orange:#D97706;--red:#DC2626;--gray:#64748B;--border:#E2E8F0;--bg:#F8FAFC;--white:#fff}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--white);color:var(--dark)}
 
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:999;background:rgba(15,23,42,0.97);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,0.06)}
+.nav-wrap{max-width:1200px;margin:0 auto;padding:0 24px;height:64px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo-icon{width:38px;height:38px;background:linear-gradient(135deg,#2563EB,#7C3AED);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:20px}
+.logo-name{font-size:20px;font-weight:800;color:white}
+.nav-links{display:flex;gap:28px}
+.nav-links a{color:#94A3B8;text-decoration:none;font-size:14px;font-weight:500;transition:color .2s}
+.nav-links a:hover{color:white}
+.nav-btns{display:flex;gap:10px;align-items:center}
+.btn-ghost{padding:8px 16px;border:1.5px solid rgba(255,255,255,0.15);border-radius:8px;color:#CBD5E1;text-decoration:none;font-size:13px;font-weight:600;transition:all .2s;font-family:inherit}
+.btn-ghost:hover{border-color:rgba(255,255,255,0.4);color:white}
+.btn-blue{padding:9px 20px;background:#2563EB;border-radius:8px;color:white;text-decoration:none;font-size:13px;font-weight:700;transition:all .2s;font-family:inherit;border:none;cursor:pointer}
+.btn-blue:hover{background:#1D4ED8;transform:translateY(-1px)}
+
+/* HERO */
+.hero{min-height:100vh;background:linear-gradient(135deg,#060B18 0%,#0F1E3D 50%,#0F172A 100%);display:flex;align-items:center;padding:100px 24px 60px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-200px;right:-100px;width:600px;height:600px;background:radial-gradient(circle,rgba(37,99,235,0.1) 0%,transparent 70%);pointer-events:none}
+.hero-wrap{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;position:relative;z-index:1}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(37,99,235,0.15);border:1px solid rgba(37,99,235,0.3);border-radius:99px;padding:6px 16px;font-size:12px;font-weight:700;color:#93C5FD;margin-bottom:22px}
+.hero h1{font-size:50px;font-weight:800;color:white;line-height:1.12;margin-bottom:20px;letter-spacing:-1px}
+.hero h1 span{background:linear-gradient(135deg,#60A5FA,#A78BFA);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero p{font-size:17px;color:#94A3B8;line-height:1.75;margin-bottom:32px;max-width:500px}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:36px}
+.hero-btn-p{padding:14px 28px;background:linear-gradient(135deg,#2563EB,#1D4ED8);border-radius:12px;color:white;text-decoration:none;font-size:15px;font-weight:700;transition:all .25s;display:inline-flex;align-items:center;gap:8px;box-shadow:0 8px 24px rgba(37,99,235,0.3)}
+.hero-btn-p:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(37,99,235,0.5)}
+.hero-btn-s{padding:14px 28px;background:rgba(255,255,255,0.06);border:1.5px solid rgba(255,255,255,0.15);border-radius:12px;color:white;text-decoration:none;font-size:15px;font-weight:600;transition:all .2s}
+.hero-btn-s:hover{background:rgba(255,255,255,0.1)}
+.hero-trust{display:flex;gap:20px;flex-wrap:wrap}
+.trust-item{display:flex;align-items:center;gap:6px;font-size:12.5px;color:#64748B}
+.trust-dot{width:6px;height:6px;border-radius:50%;background:#16A34A;flex-shrink:0}
+
+/* Mockup */
+.mockup{background:white;border-radius:18px;overflow:hidden;box-shadow:0 40px 100px rgba(0,0,0,0.5);border:1px solid rgba(255,255,255,0.08)}
+.mockup-bar{background:#0F172A;height:40px;display:flex;align-items:center;padding:0 16px;gap:8px}
+.dot{width:11px;height:11px;border-radius:50%}
+.mockup-url{background:rgba(255,255,255,0.06);border-radius:6px;padding:3px 12px;color:#64748B;font-size:10px;margin-left:8px}
+.mockup-body{background:#F1F5F9;padding:12px;display:grid;grid-template-columns:120px 1fr;gap:10px;min-height:320px}
+.m-sidebar{background:#0F172A;border-radius:10px;padding:8px 0}
+.m-logo{padding:8px 10px;color:white;font-weight:800;font-size:11px;margin-bottom:4px}
+.m-nav{padding:5px 10px;font-size:9.5px;color:#64748B;border-left:2px solid transparent}
+.m-nav.active{background:rgba(37,99,235,0.15);color:#60A5FA;border-left-color:#2563EB}
+.m-content{display:flex;flex-direction:column;gap:8px}
+.m-stats{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:5px}
+.m-stat{background:white;border-radius:7px;padding:8px;border:1px solid #E2E8F0}
+.m-val{font-size:13px;font-weight:800;color:#2563EB}
+.m-lbl{font-size:7.5px;color:#94A3B8;margin-top:1px}
+.m-chart{background:white;border-radius:7px;padding:9px;border:1px solid #E2E8F0}
+.m-chart-title{font-size:8.5px;font-weight:700;color:#0F172A;margin-bottom:5px}
+.m-bars{display:flex;align-items:flex-end;gap:4px;height:45px}
+.m-bar{flex:1;border-radius:3px 3px 0 0}
+.m-table{background:white;border-radius:7px;border:1px solid #E2E8F0;overflow:hidden}
+.m-th{background:#F8FAFC;padding:5px 8px;display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:4px}
+.m-th span{font-size:7px;font-weight:700;color:#94A3B8;text-transform:uppercase}
+.m-tr{padding:5px 8px;display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:4px;border-top:1px solid #F1F5F9}
+.m-tr span{font-size:8px;color:#64748B}
+.bg{background:#D1FAE5;color:#065F46;padding:1px 5px;border-radius:99px;font-size:7px;font-weight:700}
+.br{background:#FEE2E2;color:#991B1B;padding:1px 5px;border-radius:99px;font-size:7px;font-weight:700}
+.bo{background:#FEF3C7;color:#92400E;padding:1px 5px;border-radius:99px;font-size:7px;font-weight:700}
+
+/* GENERAL */
+section{padding:80px 24px}
+.wrap{max-width:1200px;margin:0 auto}
+.sec-label{font-size:12px;font-weight:700;color:var(--blue);text-transform:uppercase;letter-spacing:2px;margin-bottom:12px}
+.sec-title{font-size:38px;font-weight:800;color:var(--dark);margin-bottom:14px;line-height:1.18;letter-spacing:-.5px}
+.sec-sub{font-size:17px;color:var(--gray);line-height:1.75;max-width:600px}
+.center{text-align:center}.center .sec-sub{margin:0 auto}
+
+/* WHO ITS FOR */
+.types-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:44px}
+.type-card{background:white;border-radius:16px;padding:26px 20px;border:1px solid var(--border);text-align:center;transition:all .2s}
+.type-card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(0,0,0,0.08);border-color:var(--blue)}
+.type-emoji{font-size:40px;margin-bottom:12px}
+.type-title{font-size:15px;font-weight:700;color:var(--dark);margin-bottom:7px}
+.type-desc{font-size:13px;color:var(--gray);line-height:1.6}
+.type-tag{font-size:11px;font-weight:700;color:var(--blue);background:#EFF6FF;padding:3px 10px;border-radius:99px;display:inline-block;margin-top:10px}
+
+/* FEATURES */
+.feat-bg{background:var(--bg)}
+.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
+.feat-card{background:white;border-radius:16px;padding:24px;border:1px solid var(--border);transition:all .2s}
+.feat-card:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(0,0,0,0.08);border-color:var(--blue)}
+.feat-icon{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:14px}
+.feat-title{font-size:15px;font-weight:700;color:var(--dark);margin-bottom:7px}
+.feat-desc{font-size:13.5px;color:var(--gray);line-height:1.65}
+.feat-tag{font-size:11px;font-weight:700;color:var(--blue);background:#EFF6FF;padding:3px 10px;border-radius:99px;display:inline-block;margin-top:10px}
+
+/* STATS */
+.stats-band{background:linear-gradient(135deg,#0F172A,#1E3A8A);padding:56px 24px}
+.stats-inner{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:repeat(5,1fr);gap:24px;text-align:center}
+.stat-val{font-size:36px;font-weight:800;color:white;margin-bottom:6px}
+.stat-lbl{font-size:13px;color:#94A3B8}
+
+/* HOW IT WORKS */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:48px}
+.step{text-align:center;background:white;border-radius:16px;padding:30px 22px;border:1px solid var(--border)}
+.step-num{width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#2563EB,#7C3AED);display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:800;color:white;margin:0 auto 18px;box-shadow:0 6px 20px rgba(37,99,235,0.35)}
+.step-title{font-size:17px;font-weight:700;color:var(--dark);margin-bottom:8px}
+.step-desc{font-size:13.5px;color:var(--gray);line-height:1.65}
+.step-time{font-size:12px;font-weight:700;color:var(--green);margin-top:12px;background:#F0FDF4;padding:4px 12px;border-radius:99px;display:inline-block}
+
+/* PRICING */
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px;align-items:start}
+.price-card{background:white;border-radius:20px;padding:30px;border:2px solid var(--border);position:relative;transition:all .2s}
+.price-card.pop{border-color:#2563EB;box-shadow:0 12px 40px rgba(37,99,235,0.15);transform:scale(1.02)}
+.pop-badge{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,#2563EB,#7C3AED);color:white;padding:4px 18px;border-radius:99px;font-size:12px;font-weight:700;white-space:nowrap}
+.price-plan{font-size:11px;font-weight:700;color:var(--gray);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:8px}
+.price-amount{font-size:40px;font-weight:800;color:var(--dark);letter-spacing:-1px;margin-bottom:4px}
+.price-amount span{font-size:14px;font-weight:400;color:var(--gray)}
+.price-flats{font-size:13px;color:var(--gray);margin-bottom:20px;padding-bottom:20px;border-bottom:1px solid var(--border)}
+.price-ex{font-size:11px;font-weight:700;color:var(--blue);margin-top:4px}
+.price-features{list-style:none;margin-bottom:24px}
+.price-features li{font-size:13.5px;color:var(--gray);padding:6px 0;display:flex;gap:8px;align-items:flex-start;border-bottom:1px solid #F8FAFC}
+.price-features li::before{content:'✓';color:var(--green);font-weight:800;flex-shrink:0}
+.price-btn{display:block;text-align:center;padding:12px;border-radius:10px;font-size:14px;font-weight:700;text-decoration:none;transition:all .2s;font-family:inherit;cursor:pointer;border:none;width:100%}
+.pb-outline{border:2px solid #2563EB!important;color:#2563EB;background:white}
+.pb-outline:hover{background:#2563EB;color:white}
+.pb-fill{background:linear-gradient(135deg,#2563EB,#1D4ED8);color:white;box-shadow:0 4px 16px rgba(37,99,235,0.3);border:none}
+.pb-fill:hover{transform:translateY(-1px)}
+.price-note{text-align:center;font-size:13px;color:var(--gray);margin-top:24px}
+
+/* TESTIMONIALS */
+.testi-bg{background:var(--bg)}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
+.testi-card{background:white;border-radius:16px;padding:26px;border:1px solid var(--border)}
+.stars{color:#F59E0B;font-size:16px;margin-bottom:12px;letter-spacing:2px}
+.testi-text{font-size:14px;color:var(--gray);line-height:1.75;margin-bottom:18px;font-style:italic}
+.testi-author{display:flex;align-items:center;gap:12px}
+.author-av{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#2563EB,#7C3AED);display:flex;align-items:center;justify-content:center;color:white;font-weight:800;font-size:15px;flex-shrink:0}
+.author-name{font-size:13px;font-weight:700;color:var(--dark)}
+.author-role{font-size:11.5px;color:var(--gray)}
+.author-loc{font-size:11px;color:var(--blue);font-weight:600}
+
+/* COMPARE */
+.compare-tbl{margin-top:36px;border-radius:16px;overflow:hidden;border:1px solid var(--border)}
+.c-hdr{display:grid;grid-template-columns:3fr 1.2fr 1fr 1fr 1fr;background:var(--dark);padding:16px 22px;gap:10px}
+.c-hdr span{font-size:12px;font-weight:700;color:white;text-align:center}
+.c-hdr span:first-child{text-align:left;color:#94A3B8}
+.c-hdr .sp{color:#60A5FA;font-size:13px}
+.c-row{display:grid;grid-template-columns:3fr 1.2fr 1fr 1fr 1fr;padding:13px 22px;gap:10px;border-top:1px solid var(--border);align-items:center}
+.c-row:nth-child(even){background:var(--bg)}
+.c-row span{font-size:13px;color:var(--gray);text-align:center}
+.c-row span:first-child{text-align:left;font-weight:600;color:var(--dark)}
+.chk{color:var(--green);font-size:16px;font-weight:800}
+.crs{color:#CBD5E1;font-size:16px}
+.hi{color:var(--blue);font-weight:700}
+
+/* SECURITY */
+.sec-bg{background:#0F172A}
+.sec-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px}
+.sec-card{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:22px}
+.sec-icon{font-size:26px;margin-bottom:10px}
+.sec-title{font-size:13.5px;font-weight:700;color:white;margin-bottom:5px}
+.sec-desc{font-size:12px;color:#64748B;line-height:1.6}
+
+/* CTA */
+.cta-sec{background:linear-gradient(135deg,#060B18,#0F1E3D,#0F172A);padding:80px 24px}
+.cta-wrap{max-width:700px;margin:0 auto;text-align:center}
+.cta-sec h2{font-size:42px;font-weight:800;color:white;margin-bottom:14px;line-height:1.15;letter-spacing:-.5px}
+.cta-sec h2 span{background:linear-gradient(135deg,#60A5FA,#A78BFA);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.cta-sec p{font-size:17px;color:#94A3B8;margin-bottom:32px;line-height:1.7}
+.cta-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:24px}
+.cta-btn-p{padding:15px 34px;background:linear-gradient(135deg,#2563EB,#1D4ED8);border-radius:12px;color:white;text-decoration:none;font-size:15px;font-weight:700;transition:all .25s;box-shadow:0 8px 24px rgba(37,99,235,0.3)}
+.cta-btn-p:hover{transform:translateY(-2px);box-shadow:0 12px 36px rgba(37,99,235,0.5)}
+.cta-btn-s{padding:15px 34px;background:rgba(255,255,255,0.08);border:1.5px solid rgba(255,255,255,0.15);border-radius:12px;color:white;text-decoration:none;font-size:15px;font-weight:700;transition:all .2s}
+.cta-btn-s:hover{background:rgba(255,255,255,0.12)}
+.cta-contact{display:flex;justify-content:center;gap:24px;flex-wrap:wrap;font-size:13px;color:#475569}
+.cta-contact a{color:#64748B;text-decoration:none;display:flex;align-items:center;gap:5px}
+.cta-contact a:hover{color:#94A3B8}
+
+/* FOOTER */
+footer{background:#060B18;padding:60px 24px 28px;border-top:1px solid #0F172A}
+.foot-wrap{max-width:1200px;margin:0 auto}
+.foot-top{display:grid;grid-template-columns:2.5fr 1fr 1fr 1fr;gap:44px;margin-bottom:44px}
+.foot-desc{color:#475569;font-size:13px;line-height:1.75;margin-top:12px;max-width:260px}
+.foot-col h4{font-size:11px;font-weight:700;color:#64748B;margin-bottom:16px;text-transform:uppercase;letter-spacing:1.5px}
+.foot-col a{display:block;color:#475569;text-decoration:none;font-size:13px;margin-bottom:10px;transition:color .2s}
+.foot-col a:hover{color:white}
+.foot-bottom{border-top:1px solid #0F172A;padding-top:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.foot-bottom p{font-size:12px;color:#334155}
+.foot-links{display:flex;gap:20px}
+.foot-links a{font-size:12px;color:#334155;text-decoration:none}
+.foot-links a:hover{color:#64748B}
+
+/* SCROLL BAR */
+#scrollbar{position:fixed;top:64px;left:0;height:3px;background:linear-gradient(to right,#2563EB,#7C3AED);z-index:998;transition:width .1s}
+
+/* MOBILE */
+@media(max-width:768px){
+  .hero-wrap,.foot-top{grid-template-columns:1fr}
+  .hero-visual,.nav-links{display:none}
+  .hero h1{font-size:34px}
+  .types-grid,.feat-grid,.sec-grid{grid-template-columns:1fr}
+  .steps,.price-grid,.testi-grid{grid-template-columns:1fr}
+  .price-card.pop{transform:none}
+  .stats-inner{grid-template-columns:repeat(3,1fr)}
+  .c-hdr,.c-row{grid-template-columns:2fr 1.2fr 1fr}
+  .c-hdr span:nth-child(4),.c-hdr span:nth-child(5),.c-row span:nth-child(4),.c-row span:nth-child(5){display:none}
+  .sec-title{font-size:28px}
+}
+</style>
+</head>
+<body>
+
+<div id="scrollbar"></div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-wrap">
+    <a href="/" class="logo">
+      <div class="logo-icon">🏢</div>
+      <span class="logo-name">SocietyPro</span>
+    </a>
+    <div class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#who">Who It's For</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#compare">Compare</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-btns">
+      <a href="https://societyproapp.com/resident-login" class="btn-ghost">Resident Login</a>
+      <a href="https://societyproapp.com/login" class="btn-blue">Society Login →</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-wrap">
+    <div>
+      <div class="hero-badge">🇮🇳 India's Smart Society Management Platform</div>
+      <h1>Manage Your Society<br/>the <span>Smart Way</span></h1>
+      <p>From a 20-flat cooperative to a 2000-flat township — SocietyPro helps every housing society manage maintenance, complaints, accounting, visitors and residents digitally. No paperwork. No WhatsApp chaos.</p>
+      <div class="hero-btns">
+        <a href="https://societyproapp.com/register" class="hero-btn-p">🎁 Start Free — 30 Days</a>
+        <a href="https://societyproapp.com/login" class="hero-btn-s">🔐 Society Login</a>
+      </div>
+      <div class="hero-trust">
+        <div class="trust-item"><span class="trust-dot"></span>No credit card needed</div>
+        <div class="trust-item"><span class="trust-dot"></span>Setup in 3 days</div>
+        <div class="trust-item"><span class="trust-dot"></span>Works across India</div>
+        <div class="trust-item"><span class="trust-dot"></span>₹25/flat/month</div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="mockup">
+        <div class="mockup-bar">
+          <div class="dot" style="background:#FF5F57"></div>
+          <div class="dot" style="background:#FEBC2E"></div>
+          <div class="dot" style="background:#28C840"></div>
+          <div class="mockup-url">societyproapp.com/dashboard</div>
+        </div>
+        <div class="mockup-body">
+          <div class="m-sidebar">
+            <div class="m-logo">🏢 SocietyPro</div>
+            <div class="m-nav active">📊 Dashboard</div>
+            <div class="m-nav">💰 Maintenance</div>
+            <div class="m-nav">🎫 Complaints</div>
+            <div class="m-nav">📢 Notices</div>
+            <div class="m-nav">📋 Accounting</div>
+            <div class="m-nav">🔐 Visitors</div>
+            <div class="m-nav">👥 Tenants</div>
+          </div>
+          <div class="m-content">
+            <div class="m-stats">
+              <div class="m-stat"><div class="m-val">₹1.1L</div><div class="m-lbl">Collected</div></div>
+              <div class="m-stat"><div class="m-val" style="color:#D97706">₹15K</div><div class="m-lbl">Pending</div></div>
+              <div class="m-stat"><div class="m-val" style="color:#DC2626">3</div><div class="m-lbl">Overdue</div></div>
+              <div class="m-stat"><div class="m-val" style="color:#7C3AED">88%</div><div class="m-lbl">Collection</div></div>
+            </div>
+            <div class="m-chart">
+              <div class="m-chart-title">Monthly Collection Trend</div>
+              <div class="m-bars">
+                <div class="m-bar" style="height:45%;background:linear-gradient(to top,#2563EB,#93C5FD)"></div>
+                <div class="m-bar" style="height:62%;background:linear-gradient(to top,#2563EB,#93C5FD)"></div>
+                <div class="m-bar" style="height:55%;background:linear-gradient(to top,#2563EB,#93C5FD)"></div>
+                <div class="m-bar" style="height:88%;background:linear-gradient(to top,#7C3AED,#C4B5FD)"></div>
+                <div class="m-bar" style="height:75%;background:linear-gradient(to top,#2563EB,#93C5FD)"></div>
+                <div class="m-bar" style="height:91%;background:linear-gradient(to top,#16A34A,#86EFAC)"></div>
+                <div class="m-bar" style="height:68%;background:linear-gradient(to top,#2563EB,#93C5FD)"></div>
+              </div>
+            </div>
+            <div class="m-table">
+              <div class="m-th"><span>Flat</span><span>Resident</span><span>Amount</span><span>Status</span></div>
+              <div class="m-tr"><span>A-101</span><span>Ramesh S.</span><span>₹2,500</span><span><span class="bg">Paid</span></span></div>
+              <div class="m-tr"><span>B-202</span><span>Suresh P.</span><span>₹2,500</span><span><span class="br">Overdue</span></span></div>
+              <div class="m-tr"><span>C-301</span><span>Neha S.</span><span>₹2,500</span><span><span class="bo">Pending</span></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHO IT'S FOR -->
+<section id="who">
+  <div class="wrap">
+    <div class="center">
+      <div class="sec-label">Who It's For</div>
+      <h2 class="sec-title">Built for Every Type of Society</h2>
+      <p class="sec-sub">Whether you manage 15 flats or 5,000 flats — SocietyPro scales with you across India.</p>
+    </div>
+    <div class="types-grid">
+      <div class="type-card"><div class="type-emoji">🏘️</div><div class="type-title">Small CHS</div><div class="type-desc">Replace WhatsApp and paper registers with one simple digital platform.</div><div class="type-tag">10–50 Flats</div></div>
+      <div class="type-card"><div class="type-emoji">🏢</div><div class="type-title">Mid-size Apartments</div><div class="type-desc">Multi-wing complexes with full billing, accounting, and resident management.</div><div class="type-tag">50–300 Flats</div></div>
+      <div class="type-card"><div class="type-emoji">🏙️</div><div class="type-title">Large Complexes</div><div class="type-desc">Multiple towers with professional management teams and advanced reporting.</div><div class="type-tag">300–1000 Flats</div></div>
+      <div class="type-card"><div class="type-emoji">🌆</div><div class="type-title">Townships</div><div class="type-desc">Gated communities with clubs, pools, schools and complex infrastructure.</div><div class="type-tag">1000+ Flats</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="feat-bg" id="features">
+  <div class="wrap">
+    <div class="center">
+      <div class="sec-label">Features</div>
+      <h2 class="sec-title">Everything Your Society Needs</h2>
+      <p class="sec-sub">19 powerful modules covering every aspect of society management. No third-party tools needed.</p>
+    </div>
+    <div class="feat-grid">
+      <div class="feat-card"><div class="feat-icon" style="background:#EFF6FF">💰</div><div class="feat-title">Smart Maintenance Billing</div><div class="feat-desc">Auto-generate bills for all flats. Track paid, pending and overdue. Automated SMS reminders. Collection rate 85%+.</div><div class="feat-tag">Core</div></div>
+      <div class="feat-card"><div class="feat-icon" style="background:#F0FDF4">💳</div><div class="feat-title">UPI & Online Payments</div><div class="feat-desc">Residents pay via UPI, GPay, PhonePe, credit card. Instant confirmation. No cash handling. Complete history.</div><div class="feat-tag">Core</div></div>
+      <div class="feat-card"><div class="feat-icon" style="background:#FEF2F2">🎫</div><div class="feat-title">Complaint Management</div><div class="feat-desc">Full ticket system with categories, priority, status tracking. Every complaint from open to resolved.</div><div class="feat-tag">Core</div></div>
+      <div class="feat-card"><div class="feat-icon" style="background:#FFFBEB">📢</div><div class="feat-title">Notices & Announcements</div><div class="feat-desc">Send notices instantly to all residents. Emergency alerts, meeting reminders. Acknowledgement tracking.</div><div class="feat-tag">Core</div></div>
+      <div class="feat-card"><div class="feat-icon" style="background:#EFF6FF">📊</div><div class="feat-title">Accounting & GST</div><div class="feat-desc">Income, expenses, GST invoices, balance sheet, defaulter report. Export to Excel or PDF in one click.</div><div class="feat-tag">Core</div></div>
+      <div class="feat-card"><div class="feat-icon" style="background:#F5F3FF">🏠</div><div class="feat-title">Resident Portal</div><div class="feat-desc">Every flat owner gets their own login. View dues, pay online, raise complaints, read notices anytime.</div><div class="feat-tag">Core</div></div>
+      <div class="feat-card"><div class="feat-icon" style="background:#F0FDF4">🔐</div><div class="feat-title">Visitor Management</div><div class="feat-desc">Digital gate entry, flat owner alerts, vehicle registration, searchable visitor history.</div><div class="feat-tag">Security</div></div>
+      <div class="feat-card"><div class="feat-icon" style="background:#FFF7ED">🏢</div><div class="feat-title">Facility Booking</div><div class="feat-desc">Community hall, gym, pool — digital booking with time slots and approval workflow.</div><div class="feat-tag">Amenities</div></div>
+      <div class="feat-card"><div class="feat-icon" style="background:#EFF6FF">📱</div><div class="feat-title">SMS & WhatsApp Alerts</div><div class="feat-desc">Automated dues reminders, visitor alerts, payment confirmations via SMS and WhatsApp.</div><div class="feat-tag">Communication</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-band">
+  <div class="stats-inner">
+    <div><div class="stat-val">500+</div><div class="stat-lbl">Societies across India</div></div>
+    <div><div class="stat-val">25,000+</div><div class="stat-lbl">Flats managed</div></div>
+    <div><div class="stat-val">85%+</div><div class="stat-lbl">Avg collection rate</div></div>
+    <div><div class="stat-val">₹25</div><div class="stat-lbl">Per flat per month</div></div>
+    <div><div class="stat-val">3 days</div><div class="stat-lbl">Average setup time</div></div>
+  </div>
+</div>
+
+<!-- HOW IT WORKS -->
+<section>
+  <div class="wrap">
+    <div class="center">
+      <div class="sec-label">How It Works</div>
+      <h2 class="sec-title">Live in 3 Simple Steps</h2>
+      <p class="sec-sub">No IT team. No server setup. Register and start managing your society in days.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="step-num">1</div><div class="step-title">Register Your Society</div><div class="step-desc">Go to societyproapp.com/register. Enter society name, total flats and secretary details. 30-day free trial starts immediately. No credit card needed.</div><div class="step-time">⏱ 5 minutes</div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-title">Set Up with Our Help</div><div class="step-desc">Our team calls within 24 hours. We help import your Excel data, configure all flats and set up resident access — completely free of charge.</div><div class="step-time">⏱ 1–2 days</div></div>
+      <div class="step"><div class="step-num">3</div><div class="step-title">Go Live!</div><div class="step-desc">Post first announcement. Generate first billing cycle. Residents get login credentials by SMS. Collect maintenance via UPI from day one.</div><div class="step-time">⏱ Day 3</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="feat-bg" id="pricing">
+  <div class="wrap">
+    <div class="center">
+      <div class="sec-label">Pricing</div>
+      <h2 class="sec-title">Simple, Transparent Pricing</h2>
+      <p class="sec-sub">No hidden charges. No setup fees. All plans include a 30-day free trial.</p>
+    </div>
+    <div class="price-grid">
+      <div class="price-card">
+        <div class="price-plan">STARTER</div>
+        <div class="price-amount">₹25 <span>/ flat / month</span></div>
+        <div class="price-flats">Up to 50 flats<div class="price-ex">Example: 40 flats = ₹1,000/month</div></div>
+        <ul class="price-features">
+          <li>Maintenance billing & dues</li><li>Complaint management</li>
+          <li>Announcements & notices</li><li>Accounting & GST invoices</li>
+          <li>File repository</li><li>Email support</li>
+        </ul>
+        <button onclick="window.location.href='https://societyproapp.com/register'" class="price-btn pb-outline">Start Free Trial</button>
+      </div>
+      <div class="price-card pop">
+        <div class="pop-badge">⭐ MOST POPULAR</div>
+        <div class="price-plan">STANDARD</div>
+        <div class="price-amount">₹40 <span>/ flat / month</span></div>
+        <div class="price-flats">Up to 300 flats<div class="price-ex">Example: 100 flats = ₹4,000/month</div></div>
+        <ul class="price-features">
+          <li>Everything in Starter</li><li>UPI & online payments</li>
+          <li>Visitor management</li><li>Resident portal login</li>
+          <li>Parking management</li><li>SMS alerts (100 free/mo)</li>
+          <li>Phone & email support</li>
+        </ul>
+        <button onclick="window.location.href='https://societyproapp.com/register'" class="price-btn pb-fill">Start Free Trial</button>
+      </div>
+      <div class="price-card">
+        <div class="price-plan">PREMIUM</div>
+        <div class="price-amount">₹60 <span>/ flat / month</span></div>
+        <div class="price-flats">Unlimited flats<div class="price-ex">Example: 500 flats = ₹30,000/month</div></div>
+        <ul class="price-features">
+          <li>Everything in Standard</li><li>WhatsApp automation</li>
+          <li>White-label branding</li><li>Priority phone support</li>
+          <li>SMS alerts (500 free/mo)</li><li>Dedicated account manager</li>
+          <li>API access</li>
+        </ul>
+        <button onclick="window.location.href='https://societyproapp.com/register'" class="price-btn pb-outline">Start Free Trial</button>
+      </div>
+    </div>
+    <p class="price-note">🎁 All plans include 30-day free trial · No credit card required · Cancel anytime<br/>📅 Yearly plan: Pay 10 months, get 2 months FREE (save 16%)</p>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="wrap">
+    <div class="center">
+      <div class="sec-label">Testimonials</div>
+      <h2 class="sec-title">Loved by Secretaries Across India</h2>
+      <p class="sec-sub">Real feedback from society secretaries and treasurers who switched to SocietyPro.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card"><div class="stars">★★★★★</div><p class="testi-text">"Collection rate went from 64% to 93% in the first month. The secretary's life is so much easier now."</p><div class="testi-author"><div class="author-av">RS</div><div><div class="author-name">Rajesh Sharma</div><div class="author-role">Secretary, Sunrise CHS</div><div class="author-loc">📍 Andheri, Mumbai</div></div></div></div>
+      <div class="testi-card"><div class="stars">★★★★★</div><p class="testi-text">"The accounting module saved my treasurer 2 full weekends. AGM preparation that used to take 4 days now takes 2 hours."</p><div class="testi-author"><div class="author-av">PV</div><div><div class="author-name">Priya Verma</div><div class="author-role">Treasurer, Green Park Apartments</div><div class="author-loc">📍 Kothrud, Pune</div></div></div></div>
+      <div class="testi-card"><div class="stars">★★★★★</div><p class="testi-text">"Our 320-flat complex was a management nightmare. SocietyPro brought everything under one roof. Residents love the portal."</p><div class="testi-author"><div class="author-av">AM</div><div><div class="author-name">Amit Mehta</div><div class="author-role">Chairman, Silver Oak Towers</div><div class="author-loc">📍 Gachibowli, Hyderabad</div></div></div></div>
+      <div class="testi-card"><div class="stars">★★★★★</div><p class="testi-text">"We manage 850 flats across 6 towers. SocietyPro handles everything — billing, complaints, security, facility bookings."</p><div class="testi-author"><div class="author-av">SK</div><div><div class="author-name">Sunil Kumar</div><div class="author-role">Manager, Prestige Township</div><div class="author-loc">📍 Whitefield, Bengaluru</div></div></div></div>
+      <div class="testi-card"><div class="stars">★★★★★</div><p class="testi-text">"Setup was done in 2 days. The team helped migrate all our Excel data. Residents started using the app the same week."</p><div class="testi-author"><div class="author-av">NK</div><div><div class="author-name">Neha Kapoor</div><div class="author-role">Secretary, Lotus Valley CHS</div><div class="author-loc">📍 Gurgaon, Delhi NCR</div></div></div></div>
+      <div class="testi-card"><div class="stars">★★★★★</div><p class="testi-text">"At ₹25 per flat, it is the cheapest society management software in India. Simpler and does more than others we tried."</p><div class="testi-author"><div class="author-av">RN</div><div><div class="author-name">Ravi Nair</div><div class="author-role">Secretary, Marine Heights</div><div class="author-loc">📍 Kochi, Kerala</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARE -->
+<section class="feat-bg" id="compare">
+  <div class="wrap">
+    <div class="center">
+      <div class="sec-label">Comparison</div>
+      <h2 class="sec-title">SocietyPro vs Competitors</h2>
+      <p class="sec-sub">See how we compare to the top society management platforms in India.</p>
+    </div>
+    <div class="compare-tbl">
+      <div class="c-hdr"><span>Feature</span><span class="sp">SocietyPro</span><span>Mygate</span><span>NoBrokerHood</span><span>ApnaComplex</span></div>
+      <div class="c-row"><span>Starting price/flat</span><span class="hi">₹25/mo</span><span>₹40+</span><span>₹50+</span><span>₹45+</span></div>
+      <div class="c-row"><span>30-day free trial</span><span class="chk">✓</span><span class="crs">✗</span><span class="crs">✗</span><span class="crs">✗</span></div>
+      <div class="c-row"><span>Works for any size</span><span class="chk">✓</span><span class="chk">✓</span><span class="chk">✓</span><span class="chk">✓</span></div>
+      <div class="c-row"><span>Maintenance billing</span><span class="chk">✓</span><span class="chk">✓</span><span class="chk">✓</span><span class="chk">✓</span></div>
+      <div class="c-row"><span>Accounting & GST</span><span class="chk">✓</span><span class="chk">✓</span><span class="chk">✓</span><span class="chk">✓</span></div>
+      <div class="c-row"><span>Resident portal</span><span class="chk">✓</span><span class="chk">✓</span><span class="chk">✓</span><span class="chk">✓</span></div>
+      <div class="c-row"><span>Facility booking</span><span class="chk">✓</span><span class="crs">✗</span><span class="chk">✓</span><span class="chk">✓</span></div>
+      <div class="c-row"><span>Discussion forum</span><span class="chk">✓</span><span class="crs">✗</span><span class="crs">✗</span><span class="chk">✓</span></div>
+      <div class="c-row"><span>Setup time</span><span class="hi">1–3 days</span><span>1–2 weeks</span><span>1–2 weeks</span><span>2–4 weeks</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- SECURITY -->
+<section class="sec-bg">
+  <div class="wrap">
+    <div class="center">
+      <div class="sec-label" style="color:#60A5FA">Security & Trust</div>
+      <h2 class="sec-title" style="color:white">Your Data is Safe with Us</h2>
+      <p class="sec-sub" style="color:#64748B;margin:0 auto">Bank-grade security protecting every society's financial and personal data.</p>
+    </div>
+    <div class="sec-grid">
+      <div class="sec-card"><div class="sec-icon">🔒</div><div class="sec-title">HTTPS Encryption</div><div class="sec-desc">All data encrypted in transit with SSL/TLS. Automatic HTTPS on all connections.</div></div>
+      <div class="sec-card"><div class="sec-icon">🏦</div><div class="sec-title">Society Data Isolation</div><div class="sec-desc">Each society's data is completely separated. Architectural impossibility of cross-access.</div></div>
+      <div class="sec-card"><div class="sec-icon">🔑</div><div class="sec-title">Role-Based Access</div><div class="sec-desc">Secretary, treasurer, committee, and residents each see only what they are permitted to.</div></div>
+      <div class="sec-card"><div class="sec-icon">💾</div><div class="sec-title">Daily Backups</div><div class="sec-desc">Database backed up every 24 hours. 7-day retention. Your data is never permanently lost.</div></div>
+      <div class="sec-card"><div class="sec-icon">📊</div><div class="sec-title">Audit Trail</div><div class="sec-desc">Every payment, receipt, and dues change logged with timestamp. Complete reconciliation trail.</div></div>
+      <div class="sec-card"><div class="sec-icon">💳</div><div class="sec-title">PCI-DSS Payments</div><div class="sec-desc">Payments via Razorpay — PCI-DSS Level 1. Card data never touches our servers.</div></div>
+      <div class="sec-card"><div class="sec-icon">🛡️</div><div class="sec-title">DDoS Protection</div><div class="sec-desc">Cloudflare WAF and DDoS protection active. Your app stays up even under attack.</div></div>
+      <div class="sec-card"><div class="sec-icon">📤</div><div class="sec-title">Data Ownership</div><div class="sec-desc">You own your data. Full CSV/Excel export at any time. No lock-in, ever.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-sec" id="contact">
+  <div class="cta-wrap">
+    <h2>Ready to Manage Your Society<br/><span>the Smart Way?</span></h2>
+    <p>Join hundreds of societies across India. Start your 30-day free trial today — no credit card, no commitment, full access to all features.</p>
+    <div class="cta-btns">
+      <a href="https://societyproapp.com/register" class="cta-btn-p">🎁 Start Free Trial →</a>
+      <a href="https://societyproapp.com/login" class="cta-btn-s">🔐 Society Login</a>
+    </div>
+    <div class="cta-contact">
+      <a href="tel:+919820012345">📞 +91 98200 12345</a>
+      <a href="mailto:info@societyproapp.com">📧 info@societyproapp.com</a>
+      <a href="https://societyproapp.com/resident-login">👤 Resident Login</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-wrap">
+    <div class="foot-top">
+      <div>
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:4px">
+          <div style="width:36px;height:36px;background:linear-gradient(135deg,#2563EB,#7C3AED);border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:18px">🏢</div>
+          <span style="font-size:19px;font-weight:800;color:white">SocietyPro</span>
+        </div>
+        <p class="foot-desc">Smart society management platform for cooperative housing societies, apartments, and gated communities across India. From 10 flats to 10,000 flats.</p>
+        <div style="margin-top:16px;font-size:12px;color:#334155">Made in India 🇮🇳 · Serving societies nationwide</div>
+      </div>
+      <div class="foot-col">
+        <h4>Product</h4>
+        <a href="#features">Features</a>
+        <a href="#who">Who It's For</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#compare">Compare</a>
+        <a href="https://societyproapp.com/register">Register Society</a>
+      </div>
+      <div class="foot-col">
+        <h4>Login</h4>
+        <a href="https://societyproapp.com/login">Society Admin Login</a>
+        <a href="https://societyproapp.com/resident-login">Resident Portal</a>
+        <a href="https://societyproapp.com/register">Register New Society</a>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <a href="tel:+919820012345">📞 +91 98200 12345</a>
+        <a href="mailto:info@societyproapp.com">📧 info@societyproapp.com</a>
+        <a href="#">💬 WhatsApp Support</a>
+        <a href="#">📍 Pan India</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© 2026 SocietyPro. All rights reserved. · societyproapp.com</p>
+      <div class="foot-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Refund Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+window.addEventListener('scroll',()=>{
+  const h=document.documentElement;
+  document.getElementById('scrollbar').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight))*100+'%';
+});
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    e.preventDefault();
+    const t=document.querySelector(a.getAttribute('href'));
+    if(t)t.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+});
+// Animate on scroll
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.style.opacity='1';e.target.style.transform='translateY(0)'}});
+},{threshold:0.1});
+document.querySelectorAll('.feat-card,.type-card,.testi-card,.sec-card,.step,.price-card').forEach(el=>{
+  el.style.opacity='0';el.style.transform='translateY(20px)';
+  el.style.transition='opacity 0.5s ease,transform 0.5s ease';
+  obs.observe(el);
+});
+</script>
+</body>
+</html>
